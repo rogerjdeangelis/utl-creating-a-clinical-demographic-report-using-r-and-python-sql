@@ -1,0 +1,14 @@
+                                         Derived HAVE dataset (mock DM source)
+
+  Obs         USUBJID  ARMCD  SEX   RACE  AGE   STUDYID      SUBJID
+    1  001-D-001-0001         M    White   66  ACHME123  D-001-0001
+    2  001-D-001-0002         M    Black   63  ACHME123  D-001-0002
+    3  002-D-001-0003         M    White   93  ACHME123  D-001-0003
+    4  002-D-001-0004         F    White   74  ACHME123  D-001-0004
+    5  003-D-002-0005         M    Black   61  ACHME123  D-002-0005
+    6  003-D-002-0006         M    White   67  ACHME123  D-002-0006
+    7  004-D-002-0007         F    Black   67  ACHME123  D-002-0007
+    8  004-D-002-0008         M    Black   83  ACHME123  D-002-0008
+    9  005-D-003-0009         M    Black   61  ACHME123  D-003-0009
+   10  005-D-003-0010         M    Black   79  ACHME123  D-003-0010
+
