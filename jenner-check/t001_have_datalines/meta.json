@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_have_datalines",
+  "source_file": "utl-creating-a-clinical-demographic-report-using-r-and-python-sql.sas",
+  "source_blob_sha": "75ed8d50bfd6dbf2e21658f96b0a840ce44b551d",
+  "source_commit": "101a786c6a548ee2c6e69f0f6c30182ff99e65c7",
+  "notes": "The AGE/SEX/RACE/ARM DATALINES DATA step (lines 31-73 of the upstream script) that is the demographic input feeding the author's R (proc r / sqldf) and Python (proc python / pandasql) demographics-table code. Kept the DATA step byte-identical except swapping libname sd1 for WORK, and added a plain-SAS PROC FREQ / PROC MEANS pass that reproduces the same gender/race/age-by-ARM breakdown the README documents as the expected output (N=31/29, Gender F 9/13, etc)."
+}

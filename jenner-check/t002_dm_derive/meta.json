@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_dm_derive",
+  "source_file": "utl-creating-a-clinical-demographic-report-using-r-and-python-sql.sas",
+  "source_blob_sha": "75ed8d50bfd6dbf2e21658f96b0a840ce44b551d",
+  "source_commit": "101a786c6a548ee2c6e69f0f6c30182ff99e65c7",
+  "notes": "The DM-derivation DATA step (lines 528-547 of the upstream script) that builds the author's 'have' demographics dataset from a CDISC SDTM DM xport file (libname xpt xport 'd:/xpt/c01sdm_Dm.xpt'). Substituted a small mock DM-shaped inline dataset (usubjid/siteid/armcd/sex/race/age/dates) for the unreachable xport file and local d:/ path; every line of the author's derivation logic (armcd increment, studyid literal, subjid/usubjid rebuild, sex/race recodes, age+15 shift, drop list) is unmodified."
+}
